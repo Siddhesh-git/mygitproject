@@ -1,0 +1,8 @@
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\bin\Model.asdatabase
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\bin\Model.deploymenttargets
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\bin\Model.deploymentoptions
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\obj\Development\Git_Test.smproj.AssemblyReference.cache
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\obj\Development\Git_Test.smproj.CoreCompileInputs.cache
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\obj\Development\Model.asdatabase
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\obj\Development\Model.deploymentoptions
+C:\Users\SiddheshwarBandoli\source\repos\Git_Test\Git_Test\obj\Development\Model.deploymenttargets
